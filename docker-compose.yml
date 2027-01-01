@@ -44,7 +44,7 @@ services:
       - database
 
   fennixs-postgres:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     environment:
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
